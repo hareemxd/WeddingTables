@@ -8,7 +8,7 @@ Our 2025 trip to Utah was an important milestone in our relationship. We had bee
 
 # Our Visit to the Refuge
 
-As one of the most popular birding attractions around Salt Lake City, visiting the refuge was close to the top of our vacation to-do list. The morning of our first full day in Utah, we drove about 90 minutes north of Salt Lake City and parked at the visitor's center. Shortly before arriving we received our first good omen: a kestrel sighting! Katie could hardly contain her excitement: 
+As one of the most popular birding attractions around Salt Lake City, visiting the refuge was close to the top of our vacation to-do list. The morning of our first full day in Utah, we drove about 90 minutes north of Salt Lake City and parked at the visitor's center. Shortly before arriving we received our first good omen: a kestrel sighting! Katie could hardly contain her excitement. 
 
 We began our exploration on a short boardwalk hike through a system of ponds, spotting various passerine species perching on tallgrass as well as birds of prey gliding above.
 
@@ -17,11 +17,11 @@ Less than halfway through the short hike, Katie suddenly stopped, grabbed David'
 David had missed this sighting. *Do you think it was a mammal?* We scurried into a nearby duck blind and waited a minute, hoping to get another glimpse. Then, peeking out from the blind, we spotted a tiny head peering out of a hole in the ground about 10 meters ahead. It was an American stoat, checking whether the coast was clear after transporting its bounty to the underground:
 ![stoat](images/stoat.JPG)
 
-Next up was the main feature of the refuge: an auto tour on a one-way lane traversing the lush wetlands. The first major sighting was, ironically, a lifer for Katie but not David, who had seen this species multiple times growing up in Nebraska: a pair of Sandhill Cranes peacefully wading:
+Next up was the main feature of the refuge: an auto tour on a one-way lane traversing the wetlands. The first major sighting was, ironically, a lifer for Katie but not David, who had seen this species multiple times growing up in Nebraska: a pair of Sandhill Cranes peacefully wading:
 
 ![sandhill cranes](images/cranes.JPG)
 
-More lifers soon followed, including large groups of American Avocets and various species of Ibis, Grebe, countless American Coot, Merganzers, Wood and Ruddy Ducks:
+More lifers soon followed. We saw large groups of American Avocets, various species of Ibis and Grebe, countless American Coot, Merganzers, and Wood and Ruddy Ducks:
 
 A true Birdapalooza! Feeling quite accomplished, we tallied nearly 40 species by the end of the tour. David knew in his gut that there was now no going back: he was officially a birder.
 
